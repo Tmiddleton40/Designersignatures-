@@ -48,9 +48,32 @@ footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:14px;justify-con
 @media(max-width:760px){.wrap{padding-left:24px;padding-right:24px}.grid{grid-template-columns:1fr;gap:16px}.hero{padding:64px 0 54px}section{padding:52px 0}nav.wrap{gap:12px}nav .navlinks{gap:14px}nav img{max-width:175px}.example img{height:auto;max-height:230px}.card{border-radius:20px}h1{font-size:clamp(36px,9vw,52px)}}
 @media(max-width:420px){.actions{align-items:stretch;flex-direction:column}.button{width:100%}nav .navlinks{gap:12px}nav .navlinks a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
+
+/* Match the shared light Designer Signatures theme. */
+body{color:#050505}
+header{position:relative;background:transparent;border:0;padding:24px 28px 0}
+nav.wrap{width:100%;max-width:1280px;min-height:74px;gap:24px;padding:10px 20px 10px 24px;border-radius:999px;background:rgba(255,255,255,.97);border:1px solid rgba(15,23,42,.07);box-shadow:0 16px 40px rgba(15,23,42,.10);justify-content:space-between}
+nav img{max-width:180px}
+nav .navlinks{flex:1;justify-content:center;gap:clamp(16px,2.2vw,30px)}
+nav .navlinks a{font-weight:500;color:#050505}
+nav .nav-cta{display:inline-flex;align-items:center;justify-content:center;color:white;background:#050505;border:1px solid #050505;border-radius:17px;padding:12px 20px;white-space:nowrap;min-height:46px;box-shadow:0 8px 18px rgba(15,23,42,.16)}
+nav .nav-cta:hover{background:#253043;color:#fff}
+.hero{background:transparent;padding:clamp(72px,8vw,110px) 0 78px;text-align:center}
+.hero .eyebrow{border:1px solid rgba(15,23,42,.08);background:rgba(255,255,255,.8);color:#334155;box-shadow:0 6px 22px rgba(15,23,42,.04);letter-spacing:0;text-transform:none;font-size:13px;font-weight:600}
+.hero h1{color:#050505;font-size:clamp(40px,5.4vw,78px);max-width:1180px;margin:0 auto 22px;line-height:1.06;letter-spacing:-.04em}
+.hero h1 span{color:#0f766e;background:linear-gradient(90deg,#10b981 0%,#20d6bd 48%,#0f766e 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .lead{color:#4b5563;margin:0 auto 22px;max-width:790px;text-align:center}
+.hero .actions{justify-content:center}
+.button{background:#050505;color:#fff;border-color:#050505;box-shadow:0 8px 22px rgba(15,23,42,.12);border-radius:16px}
+.button:hover{background:#253043;border-color:#253043;box-shadow:0 12px 26px rgba(15,23,42,.18)}
+.secondary{background:rgba(255,255,255,.95);color:#071126;border-color:var(--line)}
+.secondary:hover{background:#fff;color:#0f766e;border-color:rgba(16,185,129,.35)}
+section:not(.hero)>.wrap>h2{color:#050505}
+@media(max-width:900px){header{padding:16px 20px 0}nav.wrap{min-height:64px;border-radius:26px;padding:10px 16px;gap:12px}nav .navlinks{flex:none;gap:14px}nav img{max-width:160px}nav .nav-cta{display:none}}
+@media(max-width:550px){header{padding:12px 14px 0}nav.wrap{justify-content:center;flex-direction:column;border-radius:24px;gap:5px;padding:10px 12px}nav .navlinks{justify-content:center;gap:14px;padding:3px 0}nav .navlinks a{font-size:13px}.hero{padding:60px 0 54px}.hero h1{font-size:clamp(35px,9vw,51px)}.hero .lead{text-align:center}}
 </style></head>
 <body>
-<header><nav class="wrap" aria-label="Primary navigation"><a href="/" aria-label="Designer Signatures home"><img src="https://res.cloudinary.com/ddvvkevdb/image/upload/f_auto,q_auto,w_260,c_limit/v1777545526/Designer-Signature-Logo_brgntx.png" alt="Designer Signatures" width="220" height="54"></a><div class="navlinks"><a href="/">Home</a><a href="/#templates">Examples</a><a href="/#pricing">Pricing</a><a href="/faq.html">FAQs</a></div></nav></header>
+<header><nav class="wrap" aria-label="Primary navigation"><a href="/" aria-label="Designer Signatures home"><img src="https://res.cloudinary.com/ddvvkevdb/image/upload/f_auto,q_auto,w_260,c_limit/v1777545526/Designer-Signature-Logo_brgntx.png" alt="Designer Signatures" width="220" height="54"></a><div class="navlinks"><a href="/">Home</a><a href="/#templates">Examples</a><a href="/#pricing">Pricing</a><a href="/faq.html">FAQs</a></div><a class="nav-cta" href="/#pricing">Get your email signature →</a></nav></header>
 <main>
 <section class="hero"><div class="wrap"><p class="eyebrow">Bespoke design · UK businesses</p><h1>Custom email signature design.<br><span>Made for your brand.</span></h1><p class="lead">Give every email a professional, personal touch. We design custom HTML email signatures for UK businesses that reflect your brand and work across Outlook, Gmail and Apple Mail, whether you work alone or manage a team.</p><div class="actions"><a class="button" href="/#pricing">View design packages from £99</a><a class="button secondary" href="#examples">See signature examples</a></div></div></section>
 <section id="examples"><div class="wrap"><h2>Real email signature design examples</h2><p>No two brands are the same. Here are a few real email signatures we’ve designed, from clean executive layouts to bold banners and accreditation badges.</p><div class="grid"><article class="card example"><img src="https://res.cloudinary.com/ddvvkevdb/image/upload/f_auto,q_auto,w_900,c_limit/v1779979842/36_ovxhw8.png" alt="Levick Stanley executive layout email signature design" loading="lazy" decoding="async" width="900" height="300"><h3>Levick Stanley</h3><p class="eyebrow">Executive layout</p><p>A clean, understated design that puts the sender’s name and contact details first.</p></article><article class="card example"><img src="https://res.cloudinary.com/ddvvkevdb/image/upload/f_auto,q_auto,w_900,c_limit/v1786261667/murray-lift-group-signature-example_tsxgy8.webp" alt="Murray Lift Group branded banner email signature design" loading="lazy" decoding="async" width="900" height="300"><h3>Murray Lift Group</h3><p class="eyebrow">Branded banner</p><p>A branded banner makes room for company news and campaigns.</p></article><article class="card example"><img src="https://res.cloudinary.com/ddvvkevdb/image/upload/f_auto,q_auto,w_900,c_limit/v1786261667/vertex-360-signature-example_xosvht.webp" alt="Vertex 360 accreditation-led design email signature design" loading="lazy" decoding="async" width="900" height="300"><h3>Vertex 360</h3><p class="eyebrow">Accreditation-led design</p><p>A professional layout that highlights accreditations without cluttering the contact details.</p></article></div><p><a href="/#templates">Explore more customer designs</a></p></div></section>
