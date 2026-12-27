@@ -852,7 +852,7 @@ section#pricing .price-head h2.sh,section#pricing .price-head h2.pricing-main-he
 #comparison .ds-compare-intro p{font-size:15px!important;line-height:1.5!important;color:#64748b!important;margin:0}
 #comparison .ds-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
 #comparison .ds-compare-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dce8e4;border-radius:22px;padding:22px;box-shadow:0 15px 42px rgba(15,23,42,.055);overflow:hidden}
-#comparison .ds-compare-managed{border-color:#58bca4;box-shadow:0 15px 42px rgba(9,146,114,.075)}
+#comparison .ds-compare-managed{border-color:#58bca4!important;box-shadow:0 15px 42px rgba(9,146,114,.075)}
 #comparison .ds-compare-badge{align-self:flex-start;background:#fff3e9;color:#a85d34;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.2}
 #comparison .ds-compare-managed .ds-compare-badge{color:#078c78;background:#e5f7ef}
 #comparison .ds-compare-card h3{font-size:clamp(21px,2.2vw,26px)!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.02em!important;color:#111827!important;margin:12px 0 5px!important}
@@ -865,7 +865,7 @@ section#pricing .price-head h2.sh,section#pricing .price-head h2.pricing-main-he
 #comparison .ds-compare-step span{font-size:10.5px;font-weight:700;text-transform:uppercase;color:#9a5a2f;display:block;margin-bottom:4px;line-height:1.15}
 #comparison .ds-compare-step p{font-size:13px;color:#111827;line-height:1.35;margin:0}
 #comparison .ds-compare-dashboard{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;background:#eef9f4;border-color:#cde9dd;padding:7px 10px}
-#comparison .ds-compare-dashboard img{width:100px;height:65px;flex-shrink:0;object-fit:cover;object-position:55% 44%;border-radius:8px}
+#comparison .ds-compare-dashboard img{display:block!important;width:100px!important;max-width:100px!important;height:65px!important;max-height:65px!important;flex:0 0 100px!important;object-fit:cover!important;object-position:55% 44%!important;border-radius:8px!important}#comparison .ds-compare-dashboard>div{min-width:0;flex:1 1 auto}
 #comparison .ds-compare-dashboard span{color:#078c78}
 #comparison .ds-compare-points{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:13.5px;color:#566779;line-height:1.35}
 #comparison .ds-compare-points li{position:relative;padding-left:18px;margin:0;color:#566779}
@@ -876,8 +876,8 @@ section#pricing .price-head h2.sh,section#pricing .price-head h2.pricing-main-he
 #comparison .ds-compare-team p{margin:0;font-size:13px;line-height:1.4;color:#566779}
 #comparison .ds-compare-clients{display:flex;gap:clamp(12px,2vw,26px);align-items:center;flex-wrap:wrap}
 #comparison .ds-compare-clients span{display:flex;align-items:center;gap:8px;white-space:nowrap;color:#111827;font-size:13px}
-#comparison .ds-compare-clients img{width:28px;height:28px;object-fit:contain}
-@media(max-width:760px){#comparison.ds-comparison-refresh{padding:52px 0 56px!important}#comparison .ds-compare-wrap{padding:0 14px!important}#comparison .ds-compare-intro{margin-bottom:25px}#comparison .ds-compare-intro h2{font-size:clamp(31px,8vw,37px)!important}#comparison .ds-compare-intro p{font-size:14px!important}#comparison .ds-compare-grid{grid-template-columns:1fr;gap:14px}#comparison .ds-compare-card{padding:17px;border-radius:19px}#comparison .ds-compare-sub,#comparison .ds-compare-points{font-size:13px}#comparison .ds-compare-image{aspect-ratio:2.1;padding:7px 10px}#comparison .ds-compare-dashboard img{width:90px;height:57px}#comparison .ds-compare-step p{font-size:12.5px}#comparison .ds-compare-team{display:block;margin-top:14px;padding:17px 15px}#comparison .ds-compare-clients{margin-top:16px;gap:14px;justify-content:space-between}#comparison .ds-compare-clients span{font-size:12px;gap:5px}#comparison .ds-compare-clients img{width:24px;height:24px}}
+#comparison .ds-compare-clients img{display:block!important;width:28px!important;max-width:28px!important;height:28px!important;max-height:28px!important;flex:0 0 28px!important;object-fit:contain!important}
+@media(max-width:760px){#comparison.ds-comparison-refresh{padding:52px 0 56px!important}#comparison .ds-compare-wrap{padding:0 14px!important}#comparison .ds-compare-intro{margin-bottom:25px}#comparison .ds-compare-intro h2{font-size:clamp(31px,8vw,37px)!important}#comparison .ds-compare-intro p{font-size:14px!important}#comparison .ds-compare-grid{grid-template-columns:1fr;gap:14px}#comparison .ds-compare-card{padding:17px;border-radius:19px}#comparison .ds-compare-sub,#comparison .ds-compare-points{font-size:13px}#comparison .ds-compare-image{aspect-ratio:2.1;padding:7px 10px}#comparison .ds-compare-dashboard img{width:90px!important;max-width:90px!important;height:57px!important;max-height:57px!important;flex:0 0 90px!important}#comparison .ds-compare-step p{font-size:12.5px}#comparison .ds-compare-team{display:block;margin-top:14px;padding:17px 15px}#comparison .ds-compare-clients{margin-top:16px;gap:14px;justify-content:space-between}#comparison .ds-compare-clients span{font-size:12px;gap:5px}#comparison .ds-compare-clients img{width:24px!important;max-width:24px!important;height:24px!important;max-height:24px!important;flex:0 0 24px!important}}
 </style>
 </head>
 <body>
